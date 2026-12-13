@@ -1,5 +1,10 @@
 # Hi there 👋 I'm Geoffrey
 
+<p align="center">
+  <img src="./geoffrey-agwasim-11-scan-loop.gif"
+       width="100%"
+       alt="Geoffrey Agwasim animated name" />
+</p>
 
 <p align="center">
   <b>IT Student · Aspiring Software Developer · Always Learning</b>
